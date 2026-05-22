@@ -1,0 +1,17 @@
+{
+  "name": "buffer-bot",
+  "version": "1.0.0",
+  "description": "Buffer → Slack alert → ✅ → Telegram + Slack broadcast",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
