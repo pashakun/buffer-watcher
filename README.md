@@ -95,3 +95,4 @@ Use the tunnel URL for both Buffer and Slack webhook settings during development
 - **Store**: `src/store.js` is in-memory and resets on restart. For production, swap it for Redis or a database. The `storePost` / `findPostBySlackTs` interface is the only thing that needs to change.
 - **Retries**: add a job queue (BullMQ, etc.) if you need guaranteed delivery.
 - **Deploy**: works on Railway, Fly.io, Render, or any Node 18+ host.
+# buffer-watcher
